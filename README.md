@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm S. Yuvaraj 👋
 
-<!--
-**Yuvaraj-2005/Yuvaraj-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** from Chennai. I use SQL, Python and Power BI to find why customers leave and what a business can do about it.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **SQL (PostgreSQL):** joins, CTEs, window functions, views
+- **Python:** Pandas, data cleaning, rule-based risk scoring
+- **Power BI:** data modelling, DAX, interactive dashboards
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Projects
+
+### [Bank Customer Churn Analytics](https://github.com/Yuvaraj-2005/Bank-Customer-Churn-Analytics)
+Built a points-based churn risk score for 10,000 bank customers. Holdout AUC 0.827; the riskiest 20% of customers include 55% of churners.
+
+### [E-commerce Retention & Delivery Analytics](https://github.com/Yuvaraj-2005/Retention-analytics)
+Analysed about 100,000 Olist orders. Late deliveries go with much lower review scores and fewer repeat purchases.
+
+## 🎯 Currently
+Looking for Data Analyst roles.
+
+## 📫 Contact
+- LinkedIn: [My LinkedIn profile](https://www.linkedin.com/in/yuvaraj-siva-53b42327b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- Email: [GMAIL](yuvarajsiva13@gmail.com)
